@@ -42,7 +42,6 @@ void State::setRegVal(Instruction reg, int val)
         break;
     default:
         throw runtime_error("no such register");
-        break;
     }
 }
 
@@ -52,31 +51,22 @@ int State::getRegVal(Instruction reg)
     {
     case Instruction::A:
         return A;
-        break;
     case Instruction::B:
         return B;
-        break;
     case Instruction::C:
         return C;
-        break;
     case Instruction::D:
         return D;
-        break;
     case Instruction::E:
         return E;
-        break;
     case Instruction::F:
         return F;
-        break;
     case Instruction::G:
         return G;
-        break;
     case Instruction::H:
-        return G;
-        break;
+        return H;
     default:
         throw runtime_error("no such register");
-        break;
     }
 }
 

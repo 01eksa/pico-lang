@@ -6,6 +6,7 @@
 #include "ConsoleTests.h"
 #include "FileReaderTests.h"
 #include "FileWriterTests.h"
+#include "StateTests.h"
 
 int main(int argc, char** argv)
 {
